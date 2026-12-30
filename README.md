@@ -49,9 +49,6 @@ The results are normal Unity assets in `Assets/LensArtGenerated`. LensArt works 
 
 ### Generate
 
-<table><tr>
-<td width="54%" valign="top">
-
 - **Quick Setup** for FLUX.1, SDXL, SD 1.5, Qwen-Image and Z-Image picks an installed model and its recommended settings
 - **Several cameras** in one run, or one view at a time
 - **ControlNet guidance** from the depth, normals and edges of the mesh
@@ -60,6 +57,8 @@ The results are normal Unity assets in `Assets/LensArtGenerated`. LensArt works 
 - **Textures up to 4096 px**
 - **Optional detail passes:** Hires Fix, Refiner, ADetailer and Skin Detailer
 - **Your own workflow:** load a ComfyUI workflow in API JSON format
+
+**Workflow modes**
 
 | Mode | What it does |
 |:--|:--|
@@ -71,10 +70,13 @@ The results are normal Unity assets in `Assets/LensArtGenerated`. LensArt works 
 | Where Empty | Fills only the parts without a texture |
 | Anti-Shade | Reduces baked light and shadows |
 
-</td>
-<td width="46%" valign="top">
+<table><tr>
+<td width="50%" valign="top">
 
 <a href="docs/motionsmith-lensart-unity-generate-prompt-model.webp"><img src="docs/motionsmith-lensart-unity-generate-prompt-model.webp" alt="Generate window with server, Quick Setup, prompt and model" width="100%"></a>
+
+</td>
+<td width="50%" valign="top">
 
 <a href="docs/motionsmith-lensart-unity-generate-target-controlnet.webp"><img src="docs/motionsmith-lensart-unity-generate-target-controlnet.webp" alt="Generate window with target, cameras and ControlNet" width="100%"></a>
 
